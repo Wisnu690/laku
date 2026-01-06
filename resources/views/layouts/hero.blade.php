@@ -10,7 +10,7 @@
                     </p>
                 </div>
                 <div class="mt-8 flex space-x-4">
-                    <a href="#" class="bg-[#6e5827] text-white px-6 py-3 rounded-lg font-medium
+                    {{-- <a href="#" class="bg-[#6e5827] text-white px-6 py-3 rounded-lg font-medium
                         hover:bg-[#8a6c31] transition">
                         Temukan Pekerjaan
                     </a>
@@ -18,7 +18,7 @@
                     <a href="#" class="bg-white text-[#6e5827] border-2 border-[#6e5827] px-6 py-3
                         rounded-lg font-medium hover:bg-[#f7f2ea] transition">
                         Pasang Lowongan
-                    </a>
+                    </a> --}}
                 </div>
             </div>
         </div>

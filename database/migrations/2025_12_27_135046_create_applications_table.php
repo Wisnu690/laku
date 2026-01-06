@@ -20,7 +20,6 @@ return new class extends Migration
             
             // --- DATA LAMARAN ---
             $table->string('cv_resume'); // Snapshot CV saat melamar
-            $table->text('message')->nullable(); // Pesan singkat untuk HRD (Optional)
             
             // --- STATUS ---
             $table->enum('status', ['pending', 'interview', 'accepted', 'rejected'])->default('pending');

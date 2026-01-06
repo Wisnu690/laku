@@ -14,7 +14,6 @@ class Application extends Model
         'user_id',
         'joblist_id', // <-- Sesuai migrasi
         'cv_resume',  // <-- Sesuai migrasi
-        'message',
         'status'
     ];
 

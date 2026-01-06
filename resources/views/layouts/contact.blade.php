@@ -8,106 +8,96 @@
         </p>
     </div>
 
-    <!-- FORM CARD -->
-    <div class="max-w-4xl mx-auto bg-white shadow-lg rounded-lg p-8">
-        <form class="space-y-6">
+    <!-- CONTACT INFO SECTION -->
+<div class="max-w-6xl mx-auto mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 text-center">
 
-            <!-- ROW 1 -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div>
-                    <label class="block font-medium text-gray-700">Nama Depan</label>
-                    <input type="text" class="w-full border border-gray-300 rounded-lg p-3 focus:ring focus:ring-blue-300" placeholder="Wisnu">
-                </div>
-
-                <div>
-                    <label class="block font-medium text-gray-700">Nama Belakang</label>
-                    <input type="text" class="w-full border border-gray-300 rounded-lg p-3 focus:ring focus:ring-blue-300" placeholder="Indrayani">
-                </div>
-            </div>
-
-            <!-- ROW 2 -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div>
-                    <label class="block font-medium text-gray-700">Email Kamu</label>
-                    <input type="email" class="w-full border border-gray-300 rounded-lg p-3 focus:ring focus:ring-blue-300" placeholder="kamu@example.com">
-                </div>
-
-                <div>
-                    <label class="block font-medium text-gray-700">Nomor Telepon</label>
-                    <input type="text" class="w-full border border-gray-300 rounded-lg p-3 focus:ring focus:ring-blue-300" placeholder="+62 812 3456 7890">
-                </div>
-            </div>
-
-            <!-- MESSAGE -->
-            <div>
-                <label class="block font-medium text-gray-700">Pesan Kamu</label>
-                <textarea rows="5" class="w-full border border-gray-300 rounded-lg p-3 focus:ring focus:ring-blue-300" placeholder="Ada kendala atau ingin bekerjasama? Tulis di sini..."></textarea>
-            </div>
-
-            <!-- TERMS -->
-            <p class="text-sm text-gray-500">
-                Dengan mengirimkan formulir ini, kamu setuju dengan
-                <a href="#" class="text-yellow-600 hover:underline">syarat & ketentuan</a> dan
-                <a href="#" class="text-yellow-600 hover:underline">kebijakan privasi</a> LAKU.
-            </p>
-
-            <!-- BUTTON -->
-            <button class="px-6 py-3 bg-yellow-600 text-white font-semibold rounded-lg hover:bg-yellow-700">
-                Kirim Pesan
-            </button>
-        </form>
+    <!-- EMAIL -->
+    <div>
+        <div class="flex justify-center mb-3">
+            <span class="p-3 bg-gray-200 rounded-full">📧</span>
+        </div>
+        <h3 class="font-semibold text-gray-900 mb-1">Email</h3>
+        <p class="text-gray-600 text-sm">
+            Untuk pertanyaan umum, kerja sama, atau bantuan terkait platform.
+        </p>
+        <a href="mailto:laku.findjob@gmail.com" class="block mt-2 text-yellow-600 hover:underline">
+            laku.findjob@gmail.com
+        </a>
     </div>
 
-    <!-- CONTACT INFO SECTION -->
-    <div class="max-w-5xl mx-auto mt-16 grid grid-cols-1 sm:grid-cols-3 gap-10 text-center">
-
-        <!-- EMAIL -->
-        <div>
-            <div class="flex justify-center mb-3">
-                <span class="p-3 bg-gray-200 rounded-full">
-                    📧
-                </span>
-            </div>
-            <h3 class="font-semibold text-gray-900 mb-1">Email LAKU</h3>
-            <p class="text-gray-600 text-sm">
-                Untuk pertanyaan umum, kerja sama, atau bantuan terkait fitur platform.
-            </p>
-            <a href="mailto:support@laku.com" class="block mt-2 text-yellow-600 hover:underline">
-                support@laku.com
-            </a>
+    <!-- PHONE -->
+    <div>
+        <div class="flex justify-center mb-3">
+            <span class="p-3 bg-gray-200 rounded-full">📞</span>
         </div>
+        <h3 class="font-semibold text-gray-900 mb-1">Telepon</h3>
+        <p class="text-gray-600 text-sm">
+            Hubungi kami untuk kendala akun atau pertanyaan cepat.
+        </p>
+        <p class="mt-2 text-yellow-600 font-medium">
+            +62 851 2345 6789
+        </p>
+    </div>
 
-        <!-- PHONE -->
-        <div>
-            <div class="flex justify-center mb-3">
-                <span class="p-3 bg-gray-200 rounded-full">
-                    📞
-                </span>
-            </div>
-            <h3 class="font-semibold text-gray-900 mb-1">Hubungi Kami</h3>
-            <p class="text-gray-600 text-sm">
-                Tim kami siap membantu terkait kendala akun, posting lowongan, atau fitur lainnya.
-            </p>
-            <p class="mt-2 text-yellow-600 font-medium">
-                +62 851 2345 6789
-            </p>
+    <!-- WHATSAPP -->
+    <div>
+        <div class="flex justify-center mb-3">
+            <span class="p-3 bg-gray-200 rounded-full">💬</span>
         </div>
+        <h3 class="font-semibold text-gray-900 mb-1">WhatsApp</h3>
+        <p class="text-gray-600 text-sm">
+            Chat langsung dengan tim LAKU untuk respon lebih cepat.
+        </p>
+        <a href="https://wa.me/6285123456789" target="_blank"
+           class="block mt-2 text-yellow-600 hover:underline">
+            Chat via WhatsApp
+        </a>
+    </div>
 
-        <!-- SUPPORT -->
-        <div>
-            <div class="flex justify-center mb-3">
-                <span class="p-3 bg-gray-200 rounded-full">
-                    ⚙️
-                </span>
-            </div>
-            <h3 class="font-semibold text-gray-900 mb-1">Pusat Bantuan</h3>
-            <p class="text-gray-600 text-sm">
-                Temukan jawaban cepat untuk masalah umum dan panduan fitur LAKU.
-            </p>
-            <a href="#" class="block mt-2 text-yellow-600 hover:underline">
-                Lihat Help Center
-            </a>
+    <!-- INSTAGRAM -->
+    <div>
+        <div class="flex justify-center mb-3">
+            <span class="p-3 bg-gray-200 rounded-full">📸</span>
         </div>
+        <h3 class="font-semibold text-gray-900 mb-1">Instagram</h3>
+        <p class="text-gray-600 text-sm">
+            Update lowongan terbaru & tips karier dari LAKU.
+        </p>
+        <a href="#" class="block mt-2 text-yellow-600 hover:underline">
+            @laku.findjob
+        </a>
+    </div>
+
+    <!-- LINKEDIN -->
+    <div>
+        <div class="flex justify-center mb-3">
+            <span class="p-3 bg-gray-200 rounded-full">💼</span>
+        </div>
+        <h3 class="font-semibold text-gray-900 mb-1">LinkedIn</h3>
+        <p class="text-gray-600 text-sm">
+            Terhubung dengan perusahaan dan peluang profesional.
+        </p>
+        <a href="#" class="block mt-2 text-yellow-600 hover:underline">
+            LAKU Official
+        </a>
+    </div>
+
+    <!-- HELP CENTER -->
+    <div>
+        <div class="flex justify-center mb-3">
+            <span class="p-3 bg-gray-200 rounded-full">⚙️</span>
+        </div>
+        <h3 class="font-semibold text-gray-900 mb-1">Pusat Bantuan</h3>
+        <p class="text-gray-600 text-sm">
+            Temukan panduan penggunaan dan solusi masalah umum.
+        </p>
+        <a href="#" class="block mt-2 text-yellow-600 hover:underline">
+            Lihat Help Center
+        </a>
+    </div>
+
+</div>
+
 
     </div>
 

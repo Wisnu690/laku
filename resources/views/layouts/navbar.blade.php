@@ -22,10 +22,10 @@
             <!-- NAVIGATION (CENTER MENU) -->
             <nav class="hidden sm:flex absolute left-1/2 -translate-x-1/2">
                 <ul class="flex gap-x-10 text-white font-medium">
-                    <li><a href="#" class="hover:text-[#b58b1f]">Beranda</a></li>
-                    <li><a href="#" class="hover:text-[#b58b1f]">Lowongan</a></li>
-                    <li><a href="#" class="hover:text-[#b58b1f]">Tentang</a></li>
-                    <li><a href="#" class="hover:text-[#b58b1f]">Kontak</a></li>
+                    <li><a href="/" class="hover:text-[#b58b1f]">Beranda</a></li>
+                    <li><a href="#loker" class="hover:text-[#b58b1f]">Lowongan</a></li>
+                    <li><a href="#about" class="hover:text-[#b58b1f]">Tentang</a></li>
+                    <li><a href="#contact" class="hover:text-[#b58b1f]">Kontak</a></li>
                 </ul>
             </nav>
 

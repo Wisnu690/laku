@@ -22,9 +22,14 @@
             <!-- NAVIGATION (CENTER MENU) -->
             <nav class="hidden sm:flex absolute left-1/2 -translate-x-1/2">
                 <ul class="flex gap-x-10 text-white font-medium">
-                    <li><a href="#" class="hover:text-[#b58b1f]">Beranda</a></li>
-                    <li><a href="#" class="hover:text-[#b58b1f]">Lowongan</a></li>
-                    <li><a href="#" class="hover:text-[#b58b1f]">Daftar Lamaran</a></li>
+                    <li><a href="{{ route('user.dashboard') }}" class="hover:text-[#b58b1f]">Beranda</a></li>
+                    <li><a href="{{ route('user.lowongan') }}" class="hover:text-[#b58b1f]">Lowongan</a></li>
+                    <li>
+                        <a href="{{ route('lamaran.history') }}" class="hover:text-[#b58b1f]">
+                            Riwayat Lamaran
+                        </a>
+                    </li>
+
                 </ul>
             </nav>
 

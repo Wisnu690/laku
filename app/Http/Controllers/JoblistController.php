@@ -7,6 +7,9 @@ use App\Models\Joblist; // Panggil Model Joblist
 use App\Models\User;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Storage;
+use App\Models\Application;
+use Illuminate\Support\Facades\Mail; // <--- Tambah ini
+use App\Mail\StatusLamaranChanged;   // <--- Tambah ini
 
 class JoblistController extends Controller
 {
@@ -232,4 +235,43 @@ public function showLowongan($id)
 
     return view('admin.lowongan-detail', compact('job'));
 }
+
+public function showApplicants($id)
+    {
+        // Cari lowongan berdasarkan ID, lalu ambil data applications beserta user-nya
+        $job = Joblist::with(['applications.user'])->findOrFail($id);
+
+        // Kirim ke view (sesuaikan nama file yang kamu buat tadi)
+        // Kalau file kamu namanya 'employer.blade.php' di dalam folder 'views', pakai 'employer'
+        // Kalau di dalam folder employer ada file applicants, pakai 'employer.applicants'
+        return view('employer.applicants', compact('job')); 
+    }
+
+    // 2. FUNGSI UPDATE STATUS PELAMAR
+    public function updateApplicationStatus(Request $request, $id)
+    {
+        $request->validate([
+        'status' => 'required|in:Pending,Interview,Accepted,Rejected'
+        ]);
+
+        // 1. Ambil data application
+        // Kita perlu load relasi 'user' (untuk email) dan 'job' (untuk judul loker di email)
+        $application = Application::with(['user', 'job'])->findOrFail($id); 
+        
+        // 2. Simpan status baru
+        $application->status = $request->status;
+        $application->save();
+
+        // 3. KIRIM EMAIL (Cek apakah user punya email)
+        if ($application->user && $application->user->email) {
+            try {
+                Mail::to($application->user->email)->send(new StatusLamaranChanged($application));
+            } catch (\Exception $e) {
+                // Opsional: Kalau gagal kirim email, biarkan aplikasi jalan terus tapi catat log
+                // \Log::error('Gagal kirim email status: ' . $e->getMessage());
+            }
+        }
+
+        return back()->with('success', 'Status pelamar diperbarui dan notifikasi email telah dikirim!');
+    }
 }

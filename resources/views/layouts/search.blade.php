@@ -41,17 +41,4 @@
             Daftar Lowongan Kerja
         </h2>
 
-        <!-- Grid Job List -->
-        <div id="job-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-             + <!-- Jobs injected by JS -->
-        </div>
-
-        <!-- Load More Button -->
-        <div class="text-center mt-10">
-            <button id="load-more"
-                class="px-6 py-2 bg-yellow-600 text-white font-semibold rounded-lg shadow hover:bg-yellow-700 transition">
-                Load More
-            </button>
-        </div>
-
     </div>

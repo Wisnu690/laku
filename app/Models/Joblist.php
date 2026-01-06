@@ -29,4 +29,12 @@ class Joblist extends Model
     {
         return $this->belongsTo(User::class);
     }
+
+    // Di dalam class Joblist extends Model ...
+
+   public function applications()
+    {
+       
+        return $this->hasMany(Application::class, 'joblist_id');
+    }
 }

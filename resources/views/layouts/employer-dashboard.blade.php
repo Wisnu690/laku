@@ -32,7 +32,7 @@
                 </a>
                 <a href="{{ route('joblists.manage') }}" class="flex items-center px-4 py-3 text-stone-400 hover:bg-stone-800 hover:text-white rounded-lg transition-colors {{ request()->routeIs('joblists.manage') ? 'bg-stone-800 text-white' : '' }}">
                     <i class="fas fa-briefcase w-6"></i>
-                    <span>Data Lowongan</span>
+                    <span>Daftar Lowongan</span>
                 </a>
             </nav>
 

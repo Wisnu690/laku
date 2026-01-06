@@ -5,7 +5,9 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use App\Models\Application;
-use App\Models\Joblist; // <-- Pastikan ini sesuai nama Model Job kamu
+use App\Models\Joblist;
+use Illuminate\Support\Facades\Mail;
+use App\Mail\ApplicationNotification;
 
 class ApplicationController extends Controller
 {
@@ -44,5 +46,38 @@ class ApplicationController extends Controller
         ]);
 
         return redirect()->back()->with('success', 'Lamaran berhasil dikirim! Good luck!');
+    }
+    public function history()
+    {
+        $userID = Auth::id();
+
+        // Ambil data lamaran milik user yang login
+        // 'with('job')' itu teknik Eager Loading biar kita bisa ambil Judul Pekerjaan dari tabel sebelah
+        $applications = Application::where('user_id', $userID)
+                                ->with('job') 
+                                ->latest()
+                                ->get();
+
+        return view('user.history', compact('applications'));
+    }
+
+    public function update(Request $request, $id)
+    {
+        $application = Application::findOrFail($id);
+    
+        // ... validasi & save ...
+        $application->status = $request->status;
+        $application->save();
+
+        dd($application->user);
+        
+        if ($application->user && $application->user->email) {
+            dd("Masuk ke proses kirim email ke: " . $application->user->email); // <--- HAPUS KOMEN INI
+            // Kirim email menggunakan Mailable yang baru kita buat
+            Mail::to($application->user->email)->send(new ApplicationNotification($application));
+        }
+
+        // Kembali ke halaman sebelumnya dengan pesan sukses
+        return back()->with('success', 'Status berhasil diperbarui dan notifikasi email sudah dikirim ke pelamar!');
     }
 }

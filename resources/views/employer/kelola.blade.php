@@ -60,17 +60,20 @@
                     </td>
 
                     <td class="p-4 text-center">
-                        <div class="flex items-center justify-center gap-2">
-                            <a href="{{ route('joblists.edit', $job->id) }}" class="p-2 bg-blue-50 text-blue-600 rounded hover:bg-blue-100 transition" title="Edit">
-                                <i class="fas fa-edit"></i>
-                            </a>
-                            <form action="{{ route('joblists.destroy', $job->id) }}" method="POST" onsubmit="return confirm('Yakin hapus lowongan ini?');">
-                                @csrf
-                                @method('DELETE') <button type="submit" class="p-2 bg-red-50 text-red-600 rounded hover:bg-red-100 transition" title="Hapus">
-                                    <i class="fas fa-trash"></i>
-                                </button>
-                            </form>
-                        </div>
+                            <div class="flex items-center justify-center gap-2">
+                                <a href="{{ route('job.applicants', $job->id) }}" class="p-2 bg-indigo-50 text-indigo-600 ...">
+                                    <i class="fas fa-eye"></i>
+                                </a>
+                                <a href="{{ route('joblists.edit', $job->id) }}" class="p-2 bg-blue-50 text-blue-600 rounded hover:bg-blue-100 transition" title="Edit">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <form action="{{ route('joblists.destroy', $job->id) }}" method="POST" onsubmit="return confirm('Yakin hapus lowongan ini?');">
+                                    @csrf
+                                    @method('DELETE') <button type="submit" class="p-2 bg-red-50 text-red-600 rounded hover:bg-red-100 transition" title="Hapus">
+                                        <i class="fas fa-trash"></i>
+                                    </button>
+                                </form>
+                            </div>
                     </td>
                 </tr>
                 @empty

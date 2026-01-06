@@ -8,25 +8,30 @@
             <div class="lg:mx-auto">
                 <h3 class="text-xl font-bold">Quick Links</h3>
                 <ul class="mt-5 ">
-                    <li class="mt-2.5"><a class="no-underline text-inherit hover:hover:text-[#b58b1f] hover:font-bold" href="index.html#beranda">Beranda</a></li>
-                    <li class="mt-2.5"><a class="no-underline text-inherit hover:hover:text-[#b58b1f] hover:font-bold" href="index.html#eksplorasi">Lowongan</a></li>
-                    <li class="mt-2.5"><a class="no-underline text-inherit hover:hover:text-[#b58b1f] hover:font-bold" href="about.html">Tentang</a></li>
-                    <li class="mt-2.5"><a class="no-underline text-inherit hover:hover:text-[#b58b1f] hover:font-bold" href="about.html">Kontak</a></li>
+                    <li class="mt-2.5"><a class="no-underline text-inherit hover:hover:text-[#b58b1f] hover:font-bold" href="/">Beranda</a></li>
+                    <li class="mt-2.5"><a class="no-underline text-inherit hover:hover:text-[#b58b1f] hover:font-bold" href="#loker">Lowongan</a></li>
+                    <li class="mt-2.5"><a class="no-underline text-inherit hover:hover:text-[#b58b1f] hover:font-bold" href="#about">Tentang</a></li>
+                    <li class="mt-2.5"><a class="no-underline text-inherit hover:hover:text-[#b58b1f] hover:font-bold" href="#contact">Kontak</a></li>
 
                 </ul>
             </div>
 
-            <div class="">
-                <h3 class="text-xl font-bold ">Hubungi Kami Melalui :</h3>
-                <div class="flex items-center text-xl mt-5 ">
-                    <a class="mr-5 text-2xl  hover:hover:text-[#b58b1f] " href="https://www.instagram.com/unseenbalii1?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                    <a class="mr-5 text-2xl  hover:hover:text-[#b58b1f] " href="https://www.facebook.com/unseenbalii1" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-                    <a class="mr-5 text-2xl  hover:hover:text-[#b58b1f] " href="https://wa.me/+6289602674136" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            <div>
+                <h3 class="text-xl font-bold mb-5">Lokasi Kami</h3>
+
+                <div class="w-full h-48 rounded-lg overflow-hidden border border-white/20">
+                    <iframe
+                        class="w-full h-full"
+                        src="https://www.google.com/maps?q=Bali&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
                 </div>
             </div>
+
             
         </div>
         <div class="text-center text-white mt-[30px] border-t-2 border-[#e9e2e2] pt-5 text text-[0.9rem]">
-            <p>&copy; 2025 Bali Unseen</p>
+            <p>&copy; 2025 Laku - Find Our Jobs</p>
         </div>
     </footer>

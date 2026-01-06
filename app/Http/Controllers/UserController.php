@@ -28,6 +28,33 @@ class UserController extends Controller
         }
     }
 
+    public function lowongan(Request $request)
+    {
+        // 1. Query Dasar (Hanya Lowongan yang Statusnya Open)
+        $query = Joblist::where('status', 'Open');
+
+        // 2. Filter Kategori (Jika user memilih kategori)
+        if ($request->filled('category')) {
+            $query->where('category', $request->category);
+        }
+
+        if ($request->filled('type')) {
+            $query->where('type', $request->type);
+        }
+
+        // 3. Filter Lokasi (Jika user memilih lokasi)
+        if ($request->filled('location')) {
+            // Gunakan LIKE agar fleksibel (misal: DB "Badung, Bali", user cari "Badung" tetap ketemu)
+            $query->where('location', 'LIKE', '%' . $request->location . '%');
+        }
+
+        // 4. Ambil data dengan Pagination
+        $jobs = $query->latest()->paginate(8);
+
+        // 5. Return View
+        return view('user.lowongan', compact('jobs'));
+    }
+
     // === HALAMAN UTAMA USER (List Lowongan) ===
     // Diakses lewat: /user/dashboard
     public function index()

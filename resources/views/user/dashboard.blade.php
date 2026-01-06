@@ -69,9 +69,11 @@
             </div>
 
             {{-- PAGINATION --}}
-            <div class="mt-10 flex justify-center bg-white p-4 rounded-lg">
-                {{ $jobs->links() }}
-            </div>
+            @if ($jobs->hasPages())
+                <div class="mt-10 flex justify-center bg-white p-4 rounded-lg">
+                    {{ $jobs->links() }}
+                </div>
+            @endif
         </div>
     </section>
 
@@ -134,7 +136,7 @@
             </div>
     </section>
     @include('layouts.contact')
-    @include('layouts.footer')
+    @include('layouts.footer-user')
     
 </body>
 </html>
