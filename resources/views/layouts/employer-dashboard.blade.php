@@ -17,7 +17,8 @@
         
         <aside class="w-64 bg-stone-900 text-white flex flex-col md:flex">
             <div class="h-20 flex items-center justify-center border-b border-stone-800">
-                <i class="fas fa-seedling text-amber-500 text-2xl mr-2"></i>
+                {{-- <i class="fas fa-seedling text-amber-500 text-2xl mr-2"></i> --}}
+                <img class="h-12 group-hover:scale-110 transition duration-300 pr-2 "  src={{ asset('img/logolakuu.png') }} alt="logo">
                 <h1 class="text-2xl font-bold tracking-wider">Laku<span class="text-amber-500">.</span></h1>
             </div>
 
